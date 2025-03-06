@@ -1,6 +1,6 @@
 Welcome to the Quake-Inferno wiki!
 
-Metrics
+# Metrics
 
 Walkways: 128 * 128 
 
@@ -21,6 +21,5 @@ Bookshelf's: 128 * 128
 Cyan Walls: 64 * 64
 
 Roof: 128 * 128
--------------------------------------------------
 
  
