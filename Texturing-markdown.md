@@ -1,7 +1,14 @@
-# Immersion and theme
+## Immersion and theme
 
  One of my goals was to choose textures that could come across as dark and light or in other words evil/good
 
 <img width="995" alt="Screenshot 2025-03-13 175958" src="https://github.com/user-attachments/assets/ac9a6c05-9f30-4d5d-8ce2-440d1e2505f0" />
 
 Due to the blood red color mix with the black it gives a dark theme that I wanted to portray in this half of the level. Because also the celling is not too dark but also not just light but kind of in the middle to represent a neutral balance to it also, so the blood red isn't too much.
+
+
+
+
+## Guidance and orientation
+My plan was to use a lighter shade of texture to guide the player to be interested and to want to explore the section to maybe get items such as armor, health, weapons.
+<img width="1002" alt="Screenshot 2025-03-13 193412" src="https://github.com/user-attachments/assets/9859b838-6719-4270-8450-64bcebd82d9d" />
