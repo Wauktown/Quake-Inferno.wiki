@@ -12,3 +12,5 @@ Due to the blood red color mix with the black it gives a dark theme that I wante
 ## Guidance and orientation
 My plan was to use a lighter shade of texture to guide the player to be interested and to want to explore the section to maybe get items such as armor, health, weapons.
 <img width="1002" alt="Screenshot 2025-03-13 193412" src="https://github.com/user-attachments/assets/9859b838-6719-4270-8450-64bcebd82d9d" />
+
+The bright red floor texture immediately draws attention, creating a strong visual cue that suggests danger or an obstacle. Meanwhile, the darker, neutral wall and floor textures help frame the scene, keeping the player's focus on potential paths forward, such as the open doorways in the distance
