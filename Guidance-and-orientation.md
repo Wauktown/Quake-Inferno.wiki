@@ -1,1 +1,0 @@
-* This texture is used to guide the player
