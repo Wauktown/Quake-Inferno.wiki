@@ -7,3 +7,5 @@ My goal for the first area was to immerse the player in a hellish, dark atmosphe
  In the screenshot, you can clearly see how the interplay of deep shadows and ambient glows accentuates the rough textures and subtle color shifts, further conveying the oppressive and otherworldly nature of the space. This deliberate lighting design not only enhances the look of the section but also deepens the overall sense of immersion, drawing players into the infernal environment.
 
 # Guidance and orientation
+My goal for this area was to use lighting strategically to guide and orient the player while maintaining the intended atmosphere. By balancing light and shadow, I directed attention toward key pathways and points of interest, ensuring that progression felt natural without the need for excessive visual cues. In the screenshot, the contrast between brighter open spaces and darker doorways subtly encourages exploration while helping the player navigate the environment intuitively.
+<img width="1277" alt="image" src="https://github.com/user-attachments/assets/4637a8af-fc1f-485c-868d-653aad7736a9" />
