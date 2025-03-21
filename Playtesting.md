@@ -14,4 +14,6 @@ Playtest 2:
 Final Playtest: 
 <img width="596" alt="image" src="https://github.com/user-attachments/assets/a56ec7fb-8cc1-44c7-a185-ffc86bc8f0fc" />
 
+file:///C:/Users/chris/Downloads/Inferno%20Depths_V0.3%20Feedback%20(3_19_25).pdf
+
 
